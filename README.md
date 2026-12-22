@@ -4,7 +4,9 @@
 Aplicación que lee facturas en PDF, extrae sus datos con un modelo de IA local (Ollama), valida que los montos cuadren y que la factura no esté repetida, y la guarda en PostgreSQL. Incluye una página web para subir, corregir y guardar facturas.
 
 ## 🎬 Demo
-[(https://github.com/user-attachments/assets/18e704a1-3e35-4409-a770-0a299a1348b2)]
+
+https://github.com/user-attachments/assets/18e704a1-3e35-4409-a770-0a299a1348b2
+
 En la demo se sube una factura cuyo total no cuadra con sus productos. La validación detecta el error, el usuario lo corrige en la página y la factura se guarda. Al intentar guardarla otra vez, se rechaza por estar repetida.
 
 ## ⚙️ Cómo funciona
