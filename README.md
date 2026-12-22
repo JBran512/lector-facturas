@@ -44,7 +44,7 @@ PDF ──► pdfplumber ──► texto ──► Ollama (qwen2.5:7b) ──►
 
 1. Clona el repositorio y crea un entorno virtual:
    ```bash
-   git clone https://github.com/TU_USUARIO/lector-facturas.git
+   git clone https://github.com/JBran512/lector-facturas.git
    cd lector-facturas
    python -m venv venv
    venv\Scripts\activate        # Windows
